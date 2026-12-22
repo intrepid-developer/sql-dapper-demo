@@ -11,17 +11,23 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="Aspire.Hosting.Testing" Version="13.0.1" />
-        <PackageReference Include="coverlet.collector" Version="6.0.4">
+        <PackageReference Include="Aspire.Hosting.Testing" Version="17.0.2" />
+        <PackageReference Include="coverlet.collector" Version="10.1.1">
           <PrivateAssets>all</PrivateAssets>
           <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
-        <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.0.1" />
-        <PackageReference Include="xunit.runner.visualstudio" Version="3.1.5">
+        <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+        <PackageReference Include="xunit.runner.visualstudio" Version="4.0.2">
           <PrivateAssets>all</PrivateAssets>
           <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
-        <PackageReference Include="xunit.v3" Version="3.2.1" />
+        <PackageReference Include="xunit.v3" Version="4.0.4" />
+        <PackageReference Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
+        <PackageReference Include="YamlDotNet" Version="18.1.2" />
+        <!-- Keep DacFx's Microsoft.Build 15.9.20 runtime assemblies out of the test output so Aspire SQL project publish can use the installed SDK. -->
+        <PackageReference Include="Microsoft.Build" Version="17.11.48" ExcludeAssets="runtime" PrivateAssets="all" />
+        <PackageReference Include="Microsoft.Build.Framework" Version="17.11.48" ExcludeAssets="runtime" PrivateAssets="all" />
+        <PackageReference Include="Microsoft.Build.Utilities.Core" Version="17.11.48" ExcludeAssets="runtime" PrivateAssets="all" />
     </ItemGroup>
 
     <ItemGroup>
